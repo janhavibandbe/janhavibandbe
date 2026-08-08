@@ -35,9 +35,4 @@ I enjoy building practical applications, solving technical problems, and transfo
 `MySQL` `MongoDB` `Postman` `Git` `GitHub`
 
 ### 🧠 Core Concepts
-`Object-Oriented Programming`  
-`Data Structures & Algorithms`  
-`Database Management Systems`  
-`Authentication & Authorization`  
-`Problem Solving`  
-`Debugging & Testing`
+`Object-Oriented Programming` `Data Structures & Algorithms` `Database Management Systems` `Authentication & Authorization` `Problem Solving` `Debugging & Testing`
