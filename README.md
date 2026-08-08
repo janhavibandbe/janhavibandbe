@@ -1,16 +1,43 @@
-## Hi there 👋
+# Hi, I'm Janhavi Bandbe 👋
 
-<!--
-**janhavibandbe/janhavibandbe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Computer Science Engineer | Software Developer | Problem Solver
 
-Here are some ideas to get you started:
+I'm a **Computer Science and Engineering graduate** with a strong interest in **software development, databases, Artificial Intelligence, and data-driven applications**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy building practical applications, solving technical problems, and transforming real-world requirements into **reliable, scalable, and user-friendly software**.
+
+---
+
+## 🎓 About Me
+
+- 🎓 **Computer Science & Engineering Graduate**
+- 📊 **CGPI: 9.09/10**
+- 💻 **Full-Stack Development**
+- 🗄️ **Database & SQL**
+- 🤖 **Artificial Intelligence & Agentic AI**
+- 🧩 **Problem Solving & Debugging**
+- 🌱 **Always learning and exploring new technologies**
+
+---
+
+## 🛠️ Tech Stack
+
+### 💻 Languages
+`JavaScript` `Java` `Python`
+
+### 🌐 Web Development
+`HTML` `CSS` `React.js` `Node.js` `Express.js` `REST APIs`
+
+### 📊 Data Analytics
+`MS Excel` `Pandas` `NumPy` `Microsoft Power BI`
+
+### 🗄️ Databases & Tools
+`MySQL` `MongoDB` `Postman` `Git` `GitHub`
+
+### 🧠 Core Concepts
+`Object-Oriented Programming`  
+`Data Structures & Algorithms`  
+`Database Management Systems`  
+`Authentication & Authorization`  
+`Problem Solving`  
+`Debugging & Testing`
